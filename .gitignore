@@ -1,0 +1,4 @@
+node_modules/
+out/
+.ci-chrome/
+public/04_kontrakan/*.wav
